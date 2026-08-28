@@ -30,7 +30,7 @@ This module resolves visibility limitations by combining **Dark Channel Prior (D
 ├── requirements.txt           # Python dependencies
 └── README.md                  # Module documentation
 
-Module 4: 3D Depth Estimation and System Integration
+###Module 4: 3D Depth Estimation and System Integration
 The 3D Depth & Integration module is responsible for estimating the distance of detected road objects using stereo vision and integrating the outputs of the individual perception modules into a unified road-perception system.
 1. Stereo Vision and Disparity Estimation
 The system uses a stereo camera setup consisting of a left and right camera. Both cameras capture the same road scene from slightly different viewpoints.
